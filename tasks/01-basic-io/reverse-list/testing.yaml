@@ -1,0 +1,11 @@
+tests:
+  - type: run-cmd
+    cmd: [build:test_reverse_list]
+    profiles:
+      - asan
+      - debug
+      - release
+  - type: report-score
+    task: reverse-list
+editable:
+  - reverse-list.cpp

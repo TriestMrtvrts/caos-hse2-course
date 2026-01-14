@@ -1,0 +1,11 @@
+tests:
+  - type: run-cmd
+    cmd: [build:test_a_plus_b]
+    profiles:
+      - debug
+      - release
+      - asan
+  - type: report-score
+    task: a-plus-b
+editable:
+  - a-plus-b.cpp

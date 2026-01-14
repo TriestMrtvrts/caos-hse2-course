@@ -1,0 +1,12 @@
+tests:
+  - type: run-cmd
+    profiles: [release]
+    cmd: [build:test_minmax]
+  - type: forbidden-patterns
+    substring:
+      - cmp
+    hint: "don't u trying to compile code? use another instruction :0"
+  - type: report-score
+    task: minmax
+editable:
+  - solution.S

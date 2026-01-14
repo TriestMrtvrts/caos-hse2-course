@@ -1,0 +1,4 @@
+add_caos_executable(solution_interactor solution.cpp)
+
+add_caos_executable(solution_interactor_glitched solution.cpp wrappers.cpp)
+target_link_libraries(solution_interactor_glitched PRIVATE glitch caos_utils)

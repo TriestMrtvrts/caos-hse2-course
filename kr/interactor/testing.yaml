@@ -1,0 +1,13 @@
+tests:
+  - type: run-cmd
+    cmd: [python3, tool:nej-runner, --checker, cmp, --run-cmd, build:solution_interactor]
+    profiles:
+      - release
+  - type: run-cmd
+    cmd: [python3, tool:nej-runner, --checker, ignore, --run-cmd, build:solution_interactor_glitched]
+    profiles:
+      - release
+  - type: report-score
+    task: interactor
+editable:
+  - solution.cpp

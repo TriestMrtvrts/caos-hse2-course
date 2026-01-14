@@ -1,0 +1,12 @@
+tests:
+  - type: run-cmd
+    cmd: [build:test_collatz]
+    profiles:
+      - debug
+      - release
+      - asan
+      - tsan
+  - type: report-score
+    task: collatz
+editable:
+  - collatz.cpp

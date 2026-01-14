@@ -1,0 +1,26 @@
+tests:
+  - type: run-cmd
+    cmd: [python3, gen_static.py, static.txt]
+    profiles:
+      - release
+  - type: run-cmd
+    cmd: [python3, tool:nej-runner, --checker, sorted-lines,
+          --run-cmd, build:solution_traverse, --may-fail-local, tests/003.dat]
+    profiles:
+      - release
+      - asan
+  - type: forbidden-patterns
+    substring:
+      - filesystem
+      - directory_iterator
+      - scandir
+      - ftw
+      - chdir
+      - fchdir
+      - telldir
+      - seekdir
+      - getpwd
+  - type: report-score
+    task: traverse
+editable:
+  - solve.cpp

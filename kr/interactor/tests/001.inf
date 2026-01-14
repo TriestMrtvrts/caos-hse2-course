@@ -1,0 +1,2 @@
+params = ../test_interactor.py ../test_solution.py input.txt
+exit_code = 0

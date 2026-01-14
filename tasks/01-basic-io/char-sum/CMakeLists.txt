@@ -1,0 +1,1 @@
+add_caos_executable(solution_char_sum solution.cpp)

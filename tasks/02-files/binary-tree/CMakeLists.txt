@@ -1,0 +1,2 @@
+add_caos_executable(solution_binary_tree solution.cpp wrappers.cpp)
+target_link_libraries(solution_binary_tree PRIVATE glitch caos_utils)

@@ -1,0 +1,10 @@
+tests:
+  - type: run-cmd
+    cmd: [tar, xf, static.tgz]
+    isolate: false
+  - type: run-cmd
+    cmd: [python3, tool:nej-runner, --run-cmd, build:solution_trie_check]
+  - type: report-score
+    task: trie-check
+editable:
+  - solution.cpp

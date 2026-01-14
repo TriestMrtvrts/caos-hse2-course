@@ -1,0 +1,3 @@
+enable_subst
+params = ${problem.problem_dir}/static/words-trie "Sulla's"
+exit_code = 0

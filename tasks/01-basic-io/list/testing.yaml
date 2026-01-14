@@ -1,0 +1,18 @@
+tests:
+  - type: run-cmd
+    cmd: [build:test_list]
+    profiles:
+      - asan
+      - debug
+      - release
+  - type: forbidden-patterns
+    token:
+      - <list>
+      - <queue>
+      - <deque>
+      - <vector>
+    hint: "Implement linked list"
+  - type: report-score
+    task: list
+editable:
+  - list.hpp

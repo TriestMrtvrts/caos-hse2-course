@@ -1,0 +1,5 @@
+enable_subst
+params = ${problem.problem_dir}/static/words-trie-sparse claustrophobia
+exit_code = 0
+max_rss_size = 128M
+max_vm_size = 2G
